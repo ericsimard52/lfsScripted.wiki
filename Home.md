@@ -1,3 +1,2 @@
 Welcome to the lfsScripted wiki!
-lfsScripted will make it easier to compile LFS. You still need to follow the instruction, but with lfsScripted, you have a bash script framework to do the work. while building a Linux distribution, things can and usually will go wrong at some point and require some rework. With lfsScripted you maintain consistency with the build commands as they are read from a file. It provides a mechanism to make backup easy throughout the whole process. 
-Except when working in build tmp toolchain mode, it installs packages in a fakeroot environment and logs the files. This could then be used as a template for package management.
+Working on it! ;)
