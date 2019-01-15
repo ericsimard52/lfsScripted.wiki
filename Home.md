@@ -18,3 +18,5 @@ you can then run pkm.sh
 First loadpkg versionCheck and run depcheck. Your host system will be check to see if it meets requirement.
 NOTE: Perl is problematic to check proper version. Issue is known.
 I then recommend following the book, and build away.
+To load a package, type loadpkg then enter pkg name.
+type listtask to see the list of task needed to be run in order.
